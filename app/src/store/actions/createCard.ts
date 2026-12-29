@@ -16,3 +16,4 @@ export const createCard = async function (this: any, card: Partial<Card>) {
       this.showNotification('Card was not created', true);
     });
 };
+/*Sample 2  */
