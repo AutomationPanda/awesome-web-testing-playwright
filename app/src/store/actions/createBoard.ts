@@ -17,3 +17,4 @@ export const createBoard = async function (this: any, name: Board['name']) {
     });
   return data;
 };
+/*Sample*/
