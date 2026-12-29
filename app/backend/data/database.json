@@ -1,5 +1,13 @@
 {
-  "boards": [],
+  "boards": [
+    {
+      "name": "Practice board",
+      "user": 0,
+      "starred": false,
+      "created": "2026-12-29",
+      "id": 1
+    }
+  ],
   "cards": [],
   "lists": [],
   "users": []
