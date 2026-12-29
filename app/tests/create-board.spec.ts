@@ -13,3 +13,4 @@ test('creates a board', async ({ page }) => {
     await expect(page.getByPlaceholder('Enter list title...'))
         .toBeVisible();
 });
+/*sample2*/
