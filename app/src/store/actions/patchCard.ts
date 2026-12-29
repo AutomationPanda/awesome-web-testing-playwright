@@ -1,4 +1,4 @@
-git push -u my-fork playwright-learningimport Card from '@/typings/card';
+import Card from '@/typings/card';
 import List from '@/typings/list';
 import axios from 'axios';
 
