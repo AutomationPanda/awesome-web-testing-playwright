@@ -7,3 +7,4 @@ test('shows the first-board input', async ({ page }) => {
     ).toBeVisible();
 });
 /* just for example*/
+/*Example 2 */
