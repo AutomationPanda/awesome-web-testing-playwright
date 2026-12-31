@@ -6,4 +6,4 @@ test('shows the first-board input', async ({ page }) => {
         page.getByPlaceholder('Name of your first board')
     ).toBeVisible();
 });
-/*It is a Welcome file*/
+/* just for example*/
